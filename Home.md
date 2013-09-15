@@ -4,7 +4,9 @@ Welcome to the CrearYBorrar wiki!
 Download the latest version here. 
 
 CLICK HERE\/
+
 [CLICK HERE<](https://sites.google.com/a/ep-student.org/crearyborrar/home)
+
 CLICK HERE/\
 
 ~~~~~~~~~~~~~~~~~
