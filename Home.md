@@ -1,7 +1,7 @@
 Welcome to the CrearYBorrar wiki!
 
 
-Download the old compiled version here. 
+Download the compiled version(1.0) here. 
 
 CLICK HERE\/
 
