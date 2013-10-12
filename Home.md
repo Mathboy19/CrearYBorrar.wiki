@@ -5,7 +5,7 @@ Download the compiled version(1.0) here.
 
 CLICK HERE\/
 
-[CLICK HERE<](https://sites.google.com/a/ep-student.org/crearyborrar/home)
+[CLICK HERE<](https://sites.google.com/site/crearyborrar1/home)
 
 CLICK HERE/\
 
