@@ -1,8 +1,8 @@
 Welcome to the CrearYBorrar wiki!
-===
+-
 
 Download the compiled version(1.0) here. 
---
+
 CLICK HERE\/
 
 [CLICK HERE<](https://sites.google.com/site/crearyborrar1/home)
